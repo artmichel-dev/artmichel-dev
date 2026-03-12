@@ -37,7 +37,6 @@ He is currently working actively on private projects.
 
 [![Website](https://img.shields.io/badge/www.artmichel.com-181717?style=flat-square&logo=google-chrome&logoColor=white)](https://www.artmichel.com)
 [![Twitter](https://img.shields.io/badge/@artmichel__eth-181717?style=flat-square&logo=x&logoColor=white)](https://twitter.com/artmichel_eth)
-[![LinkedIn](https://img.shields.io/badge/artmichel-181717?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/artmichel)
 [![Instagram](https://img.shields.io/badge/artmichel-181717?style=flat-square&logo=instagram&logoColor=white)](https://instagram.com/artmichel)
 
 </div>
@@ -45,5 +44,6 @@ He is currently working actively on private projects.
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer" width="100%"/>
+
 
 </div>

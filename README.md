@@ -21,7 +21,6 @@ He has worked independently as a developer for different projects and companies,
 In his free time, he has built and launched several personal projects:
 
 - 🤡 **[BozoGPT](https://bozogpt.com)** — The first *Ignorancia Artificial*, an AI parody trained on Mexican public education and television.
-- 🗳️ **[IA del Bienestar](https://www.aidelbienestar.com/)** — A political satire AI chatbot.
 - 💰 **[SalarioReal.com](https://salarioreal.com)** — A financial education hub and salary tax calculator for Mexican workers.
 - 💉 **[Vacunate.org](https://vacunate.org)** — A real-time geolocated map to find vaccination centers in Mexico.
 
